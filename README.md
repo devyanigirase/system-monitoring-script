@@ -35,3 +35,4 @@ cat logs/system_monitor.log
 - Git and GitHub
 - System monitoring
 - DevOps automation
+# system-monitoring-script
